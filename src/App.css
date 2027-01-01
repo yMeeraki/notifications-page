@@ -134,17 +134,14 @@ span {
 }
 
 .notification-content {
-  padding: 16px;
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
-.notification-content > p {
-  margin-right: 8px;
-}
-
 .unread-dot {
+  display: inline-block;
+  margin-left: 8px;
   width: 8px;
   height: 8px;
   border-radius: 50%;
@@ -157,12 +154,8 @@ span {
   }
 
   .notification {
-    padding: 16px 20px;
+    padding: 20px 16px;
     gap: 19px;
-  }
-
-  .notification-content {
-    padding: 18px 20px;
   }
 
   .image-box {

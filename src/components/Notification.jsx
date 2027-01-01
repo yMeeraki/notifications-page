@@ -10,11 +10,12 @@ export default function Notification({ notification }) {
             <p>
               <strong>{notification.user}</strong> {notification.action}{" "}
               {notification.target && <span>{notification.target}</span>}
+              {notification.unread && <span className="unread-dot"></span>}
             </p>
-            {notification.unread && <span className="unread-dot"></span>}
           </div>
+
           <span>{notification.time}</span>
-        </div>{" "}
+        </div>
       </div>
     </li>
   );
