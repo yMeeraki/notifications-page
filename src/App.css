@@ -58,7 +58,6 @@ body {
 main {
   background-color: var(--color-bg-surface);
   max-width: 730px;
-  max-height: 839px;
   border-radius: 15px;
   padding: clamp(1rem, 0.642rem + 1.5909vw, 1.875rem);
 }
@@ -84,4 +83,20 @@ header > button {
 
 header > button:hover {
   color: var(--color-brand-navy);
+}
+
+/* Notification */
+.image-box {
+  width: clamp(2.4375rem, 2.2841rem + 0.6818vw, 2.8125rem);
+  height: clamp(2.4375rem, 2.2841rem + 0.6818vw, 2.8125rem);
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.image-box > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
 }
