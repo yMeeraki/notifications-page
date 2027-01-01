@@ -1,52 +1,23 @@
-
-## Read This First
-
-Colours were sampled from JPG files and dimensions were estimated visually and by pixel position. Treat all measurements as approximate (±2px, with minor HEX variations). Only screenshot dimensions are exact.
-
-If the challenge starter includes a style guide or asset folder, its colours, fonts, and images take priority over this document.
-
----
-
-## 1. Overall Design
-
-A light, flat, card-based notification list with generous spacing, one navy accent, and a red unread indicator.
-
-- **Desktop:** A single white card centred on a very pale page background.
-- **Mobile:** The card and shadow disappear. Content sits on a white background, edge to edge, with 16px side margins.
-
-### Visual Hierarchy
-
-1. Header containing the page title, unread count, and action button.
-2. Vertical notification list.
-3. Unread notifications with a tinted background and red dot.
-4. Read notifications with a plain white background.
-
-There is no navigation bar, footer, form, input field, or separate icon set.
-
-No tablet design was supplied.
-
----
-
 ## 2. Design Tokens
 
 ### 2.1 Colours
 
 All values are estimated.
 
-| Token | HEX | Usage |
-|---|---|---|
-| color/bg/page | #F9FAFE | Desktop page |
-| color/bg/surface | #FFFFFF | Card and mobile page |
-| color/bg/unread | #F7F9FD | Unread notification rows |
-| color/bg/hover | #E5EFF9 | Message hover |
-| color/text/strong | #0C0F16 | Title and names |
-| color/text/body | #5C616A | Sentences and Mark all |
-| color/text/post | #565A63 | Post titles |
-| color/text/muted | #93979E | Timestamps |
-| color/brand/navy | #053380 | Count badge |
-| color/text/link | #051F4C | Group names and hover text |
-| color/status/unread | #FF5250 | Unread indicator |
-| color/border/subtle | #E3E6E9 | Message box border |
+| Token               | HEX     | Usage                      |
+| ------------------- | ------- | -------------------------- |
+| color/bg/page       | #F9FAFE | Desktop page               |
+| color/bg/surface    | #FFFFFF | Card and mobile page       |
+| color/bg/unread     | #F7F9FD | Unread notification rows   |
+| color/bg/hover      | #E5EFF9 | Message hover              |
+| color/text/strong   | #0C0F16 | Title and names            |
+| color/text/body     | #5C616A | Sentences and Mark all     |
+| color/text/post     | #565A63 | Post titles                |
+| color/text/muted    | #93979E | Timestamps                 |
+| color/brand/navy    | #053380 | Count badge                |
+| color/text/link     | #051F4C | Group names and hover text |
+| color/status/unread | #FF5250 | Unread indicator           |
+| color/border/subtle | #E3E6E9 | Message box border         |
 
 **Colour observation:** Navy text appears darker when sampled because of anti-aliasing. It may use the same colour as the count badge. Compare visually.
 
@@ -56,42 +27,38 @@ The typeface visually resembles **Plus Jakarta Sans** (Google Fonts). This ident
 
 Letter spacing is 0. Text is left-aligned, with no text transformations.
 
-| Style | Weight | Desktop Size / Line Height | Mobile Size / Line Height |
-|---|---:|---:|---:|
-| Title (H1) | 800 | 24px / 30px | 20px / 25px |
-| Badge | 800 | 16px / 20px | 16px / 20px |
-| Name, post, group | 800 | 16px / 23px | 14px / 18px |
-| Body, time | 500 | 16px / 23px | 14px / 18px |
-| Message | 500 | 16px / 21px | 14px / 18px |
-| Mark all | 500 | 16px / 20px | 14px / 18px |
+| Style             | Weight | Desktop Size / Line Height | Mobile Size / Line Height |
+| ----------------- | -----: | -------------------------: | ------------------------: |
+| Title (H1)        |    800 |                24px / 30px |               20px / 25px |
+| Badge             |    800 |                16px / 20px |               16px / 20px |
+| Name, post, group |    800 |                16px / 23px |               14px / 18px |
+| Body, time        |    500 |                16px / 23px |               14px / 18px |
+| Message           |    500 |                16px / 21px |               14px / 18px |
+| Mark all          |    500 |                16px / 20px |               14px / 18px |
 
 H2–H6 do not appear.
 
 ### 2.3 Spacing, Radii and Effects
 
-| Token | Value |
-|---|---:|
+| Token         |                   Value |
+| ------------- | ----------------------: |
 | Spacing scale | 8, 12, 16, 20, 24, 32px |
 
 | Notification row radius | 8px |
 
-| Message radius | 5px |
 | Thumbnail radius | 5px |
-
-
-
 
 ---
 
 ## 4. Interaction States
 
-| Element | Default State | Hover State |
-|---|---|---|
-| Mark all as read | Grey body text | Navy |
-| Person name | Strong text | Navy |
-| Post title | Grey bold text | Navy |
-| Message box | White with border | Pale blue fill, no visible border |
-| Thumbnail | No ring | Pale blue ring, approximately 3px |
+| Element          | Default State     | Hover State                       |
+| ---------------- | ----------------- | --------------------------------- |
+| Mark all as read | Grey body text    | Navy                              |
+| Person name      | Strong text       | Navy                              |
+| Post title       | Grey bold text    | Navy                              |
+| Message box      | White with border | Pale blue fill, no visible border |
+| Thumbnail        | No ring           | Pale blue ring, approximately 3px |
 
 All interactive elements should display a pointer cursor.
 
@@ -191,10 +158,12 @@ Place the corresponding screenshot underneath each frame:
 ### 8.2 Layout Grid
 
 **Desktop:**
+
 - One centred column.
 - Width: 730px.
 
 **Mobile:**
+
 - One stretch column.
 - Horizontal margins: 16px.
 
@@ -209,13 +178,13 @@ Place the corresponding screenshot underneath each frame:
 
 Create the following reusable components:
 
-| Component | Variants |
-|---|---|
-| Notification | State: Unread / Read |
+| Component    | Variants                       |
+| ------------ | ------------------------------ |
+| Notification | State: Unread / Read           |
 | Notification | Type: Text / Message / Picture |
-| Mark All | Default / Hover |
-| Message | Default / Hover |
-| Thumbnail | Default / Hover |
+| Mark All     | Default / Hover                |
+| Message      | Default / Hover                |
+| Thumbnail    | Default / Hover                |
 
 Use component properties and variants to avoid duplicating designs.
 
@@ -247,8 +216,6 @@ For the mobile frame, reuse the same component structure and adjust responsive p
 ---
 
 ## 10. Developer Handoff
-
-
 
 ### 10.2 Semantic HTML
 
@@ -295,7 +262,7 @@ Calculate the count:
 
 ```javascript
 const unreadCount = notifications.filter(
-  (notification) => notification.unread
+  (notification) => notification.unread,
 ).length;
 ```
 
@@ -325,6 +292,7 @@ These should be treated as implementation decisions rather than confirmed design
 ## 12. Final Implementation Checklist
 
 ### Visual Accuracy
+
 - [ ] Desktop frame matches the 1440 × 991 reference.
 - [ ] Mobile frame matches the 375 × 901 reference.
 - [ ] Correct typography and font weights.
@@ -336,6 +304,7 @@ These should be treated as implementation decisions rather than confirmed design
 - [ ] Correct text wrapping.
 
 ### Responsive Behaviour
+
 - [ ] Card treatment disappears on mobile.
 - [ ] Mobile typography scales correctly.
 - [ ] Images remain correctly aligned.
@@ -343,6 +312,7 @@ These should be treated as implementation decisions rather than confirmed design
 - [ ] All notification content remains visible.
 
 ### Interaction and Accessibility
+
 - [ ] Mark all as read works.
 - [ ] Unread count updates dynamically.
 - [ ] Notification links work where applicable.

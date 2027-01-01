@@ -9,12 +9,22 @@ export default function Notification({ notification }) {
           <div>
             <p>
               <strong>{notification.user}</strong> {notification.action}{" "}
-              {notification.target && <span>{notification.target}</span>}
+              {notification.target && (
+                <span className={`target ${notification.type === "group" && "target-group" }`}>
+                  {notification.target}
+                </span>
+              )}
               {notification.unread && <span className="unread-dot"></span>}
             </p>
           </div>
 
-          <span>{notification.time}</span>
+          <span className="timestamp">{notification.time}</span>
+
+          {notification.type === "message" && (
+            <div className="message-box">
+              <p>{notification.message}</p>
+            </div>
+          )}
         </div>
       </div>
     </li>

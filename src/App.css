@@ -20,30 +20,6 @@
   --title-line-height: clamp(1.5625rem, 1.4347rem + 0.5682vw, 1.875rem);
   --title-text-weight: 800;
 
-  /* Badge */
-  --badge-size: 1rem;
-  --badge-line-height: 1.25rem;
-  --badge-weight: 800;
-
-  /* Name, Post, Group */
-  --text-primary-size: clamp(0.875rem, 0.831rem + 0.1878vw, 1rem);
-  --text-primary-line-height: clamp(1.125rem, 1.015rem + 0.4695vw, 1.4375rem);
-  --text-primary-weight: 800;
-
-  /* Body and Time */
-  --text-body-size: clamp(0.875rem, 0.831rem + 0.1878vw, 1rem);
-  --text-body-line-height: clamp(1.125rem, 1.015rem + 0.4695vw, 1.4375rem);
-  --text-body-weight: 500;
-
-  /* Message */
-  --message-size: clamp(0.875rem, 0.831rem + 0.1878vw, 1rem);
-  --message-line-height: clamp(1.125rem, 1.059rem + 0.2817vw, 1.3125rem);
-  --message-weight: 500;
-
-  /* Mark All */
-  --text-action-size: clamp(0.875rem, 0.831rem + 0.1878vw, 1rem);
-  --text-action-line-height: clamp(1.125rem, 1.059rem + 0.1878vw, 1.25rem);
-  --text-action-weight: 500;
 }
 
 body {
@@ -54,6 +30,9 @@ body {
   align-items: center;
   min-height: 100vh;
   font-size: clamp(0.875rem, 0.8239rem + 0.2273vw, 1rem);
+  
+  line-height: clamp(1.125rem, 1.015rem + 0.4695vw, 1.4375rem);
+  font-weight: 500;
 }
 
 main {
@@ -124,8 +103,7 @@ header > button:hover {
   display: block;
 }
 
-p,
-span {
+p {
   color: var(--color-text-body);
 }
 
@@ -138,11 +116,10 @@ span {
 .notification {
   padding: 16px;
   display: flex;
-  align-items: center;
   gap: 13px;
 }
 
-.unread{
+.unread {
   border-radius: 8px;
   background-color: var(--color-bg-unread);
   box-shadow: 0 10px 40px #3747630d;
@@ -154,6 +131,20 @@ span {
   gap: 10px;
 }
 
+.message-box {
+  border-radius: 5px;
+  border: 1px solid var(--color-border-subtle);
+  padding: 18px 20px;
+  cursor: pointer;
+  margin-top: 12px;
+  max-width: 566px;
+  line-height: var(--text-body-line-height);
+}
+
+.message-box:hover {
+  background-color: #e5eff9;
+}
+
 .unread-dot {
   display: inline-block;
   margin-left: 8px;
@@ -161,6 +152,25 @@ span {
   height: 8px;
   border-radius: 50%;
   background-color: var(--color-status-unread);
+}
+
+strong {
+  color: var(--color-text-strong);
+}
+
+strong:hover {
+  color: var(--color-brand-navy);
+}
+
+.target {
+  font-weight: 800;
+}
+
+.target-group {
+}
+
+.timestamp {
+  margin: 0;
 }
 
 @media (min-width: 768px) {
@@ -180,5 +190,14 @@ span {
 
   .notification-list {
     gap: 12px;
+  }
+
+  .message-box {
+    border-radius: 5px;
+    border: 1px solid var(--color-border-subtle);
+    padding: 16px;
+    cursor: pointer;
+    margin-top: 12px;
+    width: 100%;
   }
 }
