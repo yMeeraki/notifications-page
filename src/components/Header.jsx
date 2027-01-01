@@ -1,8 +1,8 @@
 export default function Header() {
   return (
-    <Header>
+    <header>
       <h1>Notifications</h1>
       <button>3 Mark all as read</button>
-    </Header>
+    </header>
   );
 }
