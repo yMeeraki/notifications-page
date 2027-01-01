@@ -9,13 +9,23 @@ export default function Card() {
   const unreadCount = notificationList.filter(
     (notification) => notification.unread,
   ).length;
+
+  function handleMarkAsRead(id) {
+    setnotificationList((prevList) =>
+      prevList.map((item) =>
+        item.id === id ? { ...item, unread: false; } : item,
+      ),
+    );
+  }
+
+  
   return (
     <main>
       <Header unread={unreadCount} />
       <section>
         <ul className="notification-list">
           {notificationList.map((notification) => (
-            <Notification key={notification.id} notification={notification} />
+            <Notification key={notification.id} notification={notification} onMarkAsRead={handleMarkAsRead}/>
           ))}
         </ul>
       </section>

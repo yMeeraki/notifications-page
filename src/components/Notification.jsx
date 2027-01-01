@@ -1,6 +1,9 @@
-export default function Notification({ notification }) {
+export default function Notification({ notification, onMarkAsRead }) {
   return (
-    <li className={`list ${notification.unread ? "unread" : ""}`}>
+    <li
+      className={`list ${notification.unread ? "unread" : ""}`}
+      onClick={() => onMarkAsRead(notification.id)}
+    >
       <div className="notification">
         <div className="image-box">
           <img src={notification.avatar} alt={notification.user} />
