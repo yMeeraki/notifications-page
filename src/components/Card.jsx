@@ -9,9 +9,11 @@ export default function Card() {
     <main>
       <Header />
       <section>
-        {notificationList.map((notification) => (
-          <Notification key={notification.id} notification={notification} />
-        ))}
+        <ul className="notification-list">
+          {notificationList.map((notification) => (
+            <Notification key={notification.id} notification={notification} />
+          ))}
+        </ul>
       </section>
     </main>
   );

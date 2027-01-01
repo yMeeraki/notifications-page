@@ -1,6 +1,3 @@
-# Notifications Page: Figma Design Specification
-
-**Reference frames:** Desktop (1440 × 991), Mobile (375 × 901), and Active States
 
 ## Read This First
 
@@ -197,26 +194,6 @@ When moving from desktop to mobile:
 - No content is hidden.
 - Thumbnail remains on the right.
 
-### Assumed Breakpoint
-
-Use approximately **768px** as the responsive breakpoint.
-
-| Property | Desktop | Mobile |
-|---|---|---|
-| Breakpoint | Above 768px | 768px and below |
-| Page background | #F9FAFE | #FFFFFF |
-| Card width | 100%, max 730px | 100% |
-| Card padding | 30px | 16px |
-| Card radius | 15px | 0 |
-| Card shadow | Visible | None |
-| Row gap | 8px | 12px |
-
-| Avatar | 45px | 39px |
-| Thumbnail | 45px | 39px |
-| Body text | 16px | 14px |
-
-**Testing requirement:** Test the layout at 320px width to ensure there is no horizontal overflow or overlapping content.
-
 ---
 
 ## 8. Figma Setup
@@ -243,39 +220,6 @@ Place the corresponding screenshot underneath each frame:
 **Mobile:**
 - One stretch column.
 - Horizontal margins: 16px.
-
-### 8.3 Auto Layout
-
-**Card**
-- Direction: Vertical.
-- Desktop width: 730px.
-- Mobile width: Fill container.
-- Height: Hug contents.
-- Desktop padding: 30px.
-- Mobile padding: 16px.
-- Gap between header and list: approximately 24px.
-
-**Notification List**
-- Direction: Vertical.
-- Width: Fill container.
-- Desktop gap: 8px.
-- Mobile gap: 12px.
-
-**Notification Row**
-- Direction: Horizontal.
-- Alignment: Top.
-- Width: Fill container.
-- Height: Hug contents.
-
-**Content**
-- Direction: Vertical.
-- Width: Fill container.
-- Text should wrap naturally.
-- Keep each sentence in one text layer with mixed styles where required.
-
-**Message Preview**
-- Width: Fill container.
-- Height: Hug contents.
 
 ### 8.4 Constraints
 
@@ -327,19 +271,7 @@ For the mobile frame, reuse the same component structure and adjust responsive p
 
 ## 10. Developer Handoff
 
-### 10.1 CSS Specifications
 
-| Part | CSS Values and Behaviour |
-|---|---|
-| Page | Flex column, centred, 63px top spacing on desktop |
-| Card | Width 100%, max-width 730px, padding 30px (mobile 16px) |
-| List | Unordered list, flex column, gap 8px (mobile 12px) |
-| Row | Flex, align-items: flex-start, gap 19px (mobile 13px) |
-| Avatar | Fixed size, flex-shrink: 0, border-radius: 50% |
-| Content | Takes remaining width, min-width: 0 |
-| Thumbnail | Fixed size, flex-shrink: 0 |
-| Desktop units | 16px = 1rem |
-| Mobile units | 14px = 0.875rem |
 
 ### 10.2 Semantic HTML
 
