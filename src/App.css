@@ -57,7 +57,31 @@ body {
 
 main {
   background-color: var(--color-bg-surface);
-  /* 730px wide, approximately 839px tall */
   max-width: 730px;
   max-height: 839px;
+  border-radius: 15px;
+  padding: clamp(1rem, 0.642rem + 1.5909vw, 1.875rem);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  font-size: var(--text-title-size);
+  font-weight: var(--title-text-weight);
+  line-height: var(--title-line-height);
+}
+
+header > button {
+  font-family: inherit;
+  border: none;
+  color: var(--color-text-body);
+  cursor: pointer;
+}
+
+header > button:hover {
+  color: var(--color-brand-navy);
 }
