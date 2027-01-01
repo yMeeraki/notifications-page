@@ -74,7 +74,7 @@ H2–H6 do not appear.
 | Spacing scale | 8, 12, 16, 20, 24, 32px |
 
 | Notification row radius | 8px |
-| Badge radius | 6px |
+
 | Message radius | 5px |
 | Thumbnail radius | 5px |
 
