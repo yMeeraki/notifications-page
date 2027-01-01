@@ -2,12 +2,11 @@
 
 My solution to the Notifications page challenge on [Frontend Mentor](https://www.frontendmentor.io/). The design comes from Frontend Mentor; this is a React implementation of it.
 
-<!-- Add a screenshot here: ![Notifications page](./screenshot.png) -->
 
 ## Links
 
 - Code: https://github.com/yMeeraki/notifications-page
-- Live site: _add after deploying_
+- Live site: https://notification-section.netlify.app/
 
 ## Features
 
