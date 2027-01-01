@@ -58,6 +58,7 @@ h1 {
   justify-content: center;
   align-items: center;
   gap: 8px;
+  color: var(--color-text-strong);
 }
 
 .unread-count-badge {
@@ -162,12 +163,21 @@ strong {
   color: var(--color-text-strong);
 }
 
-strong:hover {
+strong:hover,
+strong:hover,
+.target:hover {
   color: var(--color-brand-navy);
+  cursor: pointer;
+}
+
+.picture:hover {
+  border: 3px solid var(--color-bg-unread);
+  cursor: pointer;
 }
 
 .target {
   font-weight: 800;
+  color: var(--color-text-post);
 }
 
 .target-group {
@@ -176,6 +186,7 @@ strong:hover {
 
 .timestamp {
   margin: 0;
+  color: var(--color-text-muted);
 }
 
 @media (min-width: 768px) {
