@@ -79,6 +79,7 @@ header > button {
   border: none;
   color: var(--color-text-body);
   cursor: pointer;
+  background-color: inherit;
 }
 
 header > button:hover {
@@ -87,8 +88,8 @@ header > button:hover {
 
 /* Notification */
 .image-box {
-  width: clamp(2.4375rem, 2.2841rem + 0.6818vw, 2.8125rem);
-  height: clamp(2.4375rem, 2.2841rem + 0.6818vw, 2.8125rem);
+  width: 39px;
+  height: 39px;
   overflow: hidden;
   border-radius: 8px;
 }
@@ -99,4 +100,39 @@ header > button:hover {
   object-fit: cover;
   object-position: center;
   display: block;
+}
+
+p,
+span {
+  color: var(--color-text-body);
+}
+
+.notification {
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.notification-content {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media (min-width: 768px) {
+  .notication {
+    padding: 16px 20px;
+    gap: 19px;
+  }
+
+  .notification-content {
+    padding: 18px 20px;
+  }
+
+  .image-box {
+    width: 45px;
+    height: 45px;
+  }
 }
