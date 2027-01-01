@@ -19,7 +19,6 @@
   --text-title-size: clamp(1.25rem, 1.1477rem + 0.4545vw, 1.5rem);
   --title-line-height: clamp(1.5625rem, 1.4347rem + 0.5682vw, 1.875rem);
   --title-text-weight: 800;
-
 }
 
 body {
@@ -30,7 +29,6 @@ body {
   align-items: center;
   min-height: 100vh;
   font-size: clamp(0.875rem, 0.8239rem + 0.2273vw, 1rem);
-  
   line-height: clamp(1.125rem, 1.015rem + 0.4695vw, 1.4375rem);
   font-weight: 500;
 }
@@ -107,6 +105,12 @@ p {
   color: var(--color-text-body);
 }
 
+.list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
 .notification-list {
   display: flex;
   flex-direction: column;
@@ -167,6 +171,7 @@ strong:hover {
 }
 
 .target-group {
+  color: var(--color-text-link);
 }
 
 .timestamp {

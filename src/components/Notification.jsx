@@ -1,24 +1,28 @@
 export default function Notification({ notification }) {
   return (
-    <li>
-      <div className={`notification ${notification.unread ? "unread" : ""}`}>
+    <li className={`list ${notification.unread ? "unread" : ""}`}>
+      <div className="notification">
         <div className="image-box">
           <img src={notification.avatar} alt={notification.user} />
         </div>
         <div className="notification-content">
           <div>
-            <p>
-              <strong>{notification.user}</strong> {notification.action}{" "}
-              {notification.target && (
-                <span className={`target ${notification.type === "group" && "target-group" }`}>
-                  {notification.target}
-                </span>
-              )}
-              {notification.unread && <span className="unread-dot"></span>}
-            </p>
-          </div>
+            <div>
+              <p>
+                <strong>{notification.user}</strong> {notification.action}{" "}
+                {notification.target && (
+                  <span
+                    className={`target ${notification.type === "group" && "target-group"}`}
+                  >
+                    {notification.target}
+                  </span>
+                )}
+                {notification.unread && <span className="unread-dot"></span>}
+              </p>
+            </div>
 
-          <span className="timestamp">{notification.time}</span>
+            <span className="timestamp">{notification.time}</span>
+          </div>
 
           {notification.type === "message" && (
             <div className="message-box">
@@ -27,6 +31,11 @@ export default function Notification({ notification }) {
           )}
         </div>
       </div>
+      {notification.type === "picture" && (
+        <div className="image-box">
+          <img className="picture" src={notification.picture} />
+        </div>
+      )}
     </li>
   );
 }
