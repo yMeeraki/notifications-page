@@ -58,8 +58,10 @@ body {
 main {
   background-color: var(--color-bg-surface);
   max-width: 730px;
+  max-height: 839px;
   border-radius: 15px;
   padding: clamp(1rem, 0.642rem + 1.5909vw, 1.875rem);
+  
 }
 
 header {
@@ -91,7 +93,6 @@ header > button:hover {
   width: 39px;
   height: 39px;
   overflow: hidden;
-  border-radius: 8px;
 }
 
 .image-box > img {
@@ -112,6 +113,10 @@ span {
   display: flex;
   align-items: center;
   gap: 13px;
+  border-radius: 8px;
+  background-color: var(--color-bg-unread);
+  border: 1px solid var(--color-border-subtle);
+  box-shadow: 0 10px 40px #3747630D;
 }
 
 .notification-content {
@@ -122,6 +127,10 @@ span {
 }
 
 @media (min-width: 768px) {
+  .card{
+
+  }
+
   .notication {
     padding: 16px 20px;
     gap: 19px;

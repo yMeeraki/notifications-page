@@ -75,13 +75,13 @@ H2–H6 do not appear.
 | Token | Value |
 |---|---:|
 | Spacing scale | 8, 12, 16, 20, 24, 32px |
-| Card radius | 15px |
+
 | Notification row radius | 8px |
 | Badge radius | 6px |
 | Message radius | 5px |
 | Thumbnail radius | 5px |
-| Message border | 1px inside |
-| Card shadow | X: 0, Y: 10, Blur: 40px, #374763 at 5% |
+
+
 
 ---
 
@@ -96,13 +96,9 @@ H2–H6 do not appear.
 | Count badge | 32 × 25px | 32 × 25px |
 | Unread row | 670 × 80px, gap 8px | 343 × 70px or 88px, gap 11–12px |
 | Row padding | 16px vertical, 20px horizontal | 16px all around |
-| Avatar | 45 × 45px | 39 × 39px |
-| Avatar-to-text gap | 19px | 13px |
+
 | Unread dot | 8 × 8px, 8px from text | 8 × 8px |
-| Message box | 566 × 97px | 263 × 121px |
-| Message padding | 18px / 20px | 16px |
-| Message-to-time spacing | 10px below time | 10px below time |
-| Picture thumbnail | 45 × 45px, right-aligned | 39 × 39px |
+
 
 ### 3.2 Images
 
@@ -214,7 +210,7 @@ Use approximately **768px** as the responsive breakpoint.
 | Card radius | 15px | 0 |
 | Card shadow | Visible | None |
 | Row gap | 8px | 12px |
-| Row content gap | 19px | 13px |
+
 | Avatar | 45px | 39px |
 | Thumbnail | 45px | 39px |
 | Body text | 16px | 14px |
