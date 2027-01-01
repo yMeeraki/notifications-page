@@ -1,13 +1,12 @@
 export default function Notification({ notification }) {
   return (
-    <div>
+    <div className="notification">
       <div className="image-box">
         <img src={notification.avatar} alt={notification.user} />
       </div>
       <div className="notification-content">
         <p>
-          <strong>{notification.user}</strong>
-          {notification.action}
+          <strong>{notification.user}</strong> {notification.action}{" "}
           {notification.target && notification.target}
         </p>
         <span>{notification.time}</span>
