@@ -1,7 +1,7 @@
 export default function Notification({ notification }) {
   return (
     <li>
-      <div className="notification">
+      <div className={`notification ${notification.unread ? "unread" : ""}`}>
         <div className="image-box">
           <img src={notification.avatar} alt={notification.user} />
         </div>
