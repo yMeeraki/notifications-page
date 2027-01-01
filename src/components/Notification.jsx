@@ -1,17 +1,21 @@
 export default function Notification({ notification }) {
   return (
-    <li className="notification">
-      <div className="image-box">
-        <img src={notification.avatar} alt={notification.user} />
+    <li>
+      <div className="notification">
+        <div className="image-box">
+          <img src={notification.avatar} alt={notification.user} />
+        </div>
+        <div className="notification-content">
+          <div>
+            <p>
+              <strong>{notification.user}</strong> {notification.action}{" "}
+              {notification.target && <span>{notification.target}</span>}
+            </p>
+            {notification.unread && <span className="unread-dot"></span>}
+          </div>
+          <span>{notification.time}</span>
+        </div>{" "}
       </div>
-      <div className="notification-content">
-        <p>
-          <strong>{notification.user}</strong> {notification.action}{" "}
-          {notification.target && <span>{notification.target}</span>}
-        </p>
-        <span>{notification.time}</span>
-      </div>
-      {notification.unread && <span className="unread-dot"></span>}
     </li>
   );
 }

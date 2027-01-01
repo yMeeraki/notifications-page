@@ -9,3 +9,10 @@ button {
   cursor: pointer;
 }
 
+/* Best practice: removes bullets only on lists styled with a class, 
+   keeping default bullets for plain rich-text lists */
+ul[class],
+ol[class] {
+  list-style: none;
+  padding: 0;
+}

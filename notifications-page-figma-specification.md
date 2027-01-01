@@ -80,29 +80,6 @@ H2–H6 do not appear.
 
 
 
----
-
-## 3. Component Specifications
-
-### 3.1 Dimensions
-
-| Component | Desktop | Mobile |
-|---|---|---|
-| Card | 730px wide, approximately 839px tall | Full width, no shadow or radius |
-| Header | 670px wide, space between | 343px wide, same layout |
-| Count badge | 32 × 25px | 32 × 25px |
-| Unread row | 670 × 80px, gap 8px | 343 × 70px or 88px, gap 11–12px |
-| Row padding | 16px vertical, 20px horizontal | 16px all around |
-
-| Unread dot | 8 × 8px, 8px from text | 8 × 8px |
-
-
-### 3.2 Images
-
-- All images are square (1:1).
-- Avatars must fill a circular container.
-- Picture thumbnails must fill a rounded-square container.
-- Images should maintain their aspect ratio without distortion.
 
 ---
 

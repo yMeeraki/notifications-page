@@ -79,6 +79,11 @@ h1 {
   line-height: var(--title-line-height);
 }
 
+.unread-count-badge {
+  width: 32px;
+  height: 25px;
+}
+
 header > button {
   font-family: inherit;
   border: none;
@@ -135,12 +140,23 @@ span {
   gap: 10px;
 }
 
+.notification-content > p {
+  margin-right: 8px;
+}
+
+.unread-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-status-unread);
+}
+
 @media (min-width: 768px) {
   main {
     margin: 63px 0;
   }
 
-  .notication {
+  .notification {
     padding: 16px 20px;
     gap: 19px;
   }
