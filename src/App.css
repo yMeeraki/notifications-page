@@ -1,0 +1,63 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+
+:root {
+  /* Colours */
+  --color-bg-page: #f9fafe /* : Desktop page */;
+  --color-bg-surface: #ffffff /* : Card and mobile page */;
+  --color-bg-unread: #f7f9fd /* : Unread notification rows */;
+  --color-bg-hover: #e5eff9 /* : Message hover */;
+  --color-text-strong: #0c0f16 /* : Title and names */;
+  --color-text-body: #5c616a /* : Sentences and Mark all */;
+  --color-text-post: #565a63 /* : Post titles */;
+  --color-text-muted: #93979e /* : Timestamps */;
+  --color-brand-navy: #053380 /* : Count badge */;
+  --color-text-link: #051f4c /* : Group names and hover text */;
+  --color-status-unread: #ff5250 /* : Unread indicator */;
+  --color-border-subtle: #e3e6e9 /* : Message box border */;
+
+  /* Title */
+  --text-title-size: clamp(1.25rem, 1.1477rem + 0.4545vw, 1.5rem);
+  --title-line-height: clamp(1.5625rem, 1.4347rem + 0.5682vw, 1.875rem);
+  --title-text-weight: 800;
+
+  /* Badge */
+  --badge-size: 1rem;
+  --badge-line-height: 1.25rem;
+  --badge-weight: 800;
+
+  /* Name, Post, Group */
+  --text-primary-size: clamp(0.875rem, 0.831rem + 0.1878vw, 1rem);
+  --text-primary-line-height: clamp(1.125rem, 1.015rem + 0.4695vw, 1.4375rem);
+  --text-primary-weight: 800;
+
+  /* Body and Time */
+  --text-body-size: clamp(0.875rem, 0.831rem + 0.1878vw, 1rem);
+  --text-body-line-height: clamp(1.125rem, 1.015rem + 0.4695vw, 1.4375rem);
+  --text-body-weight: 500;
+
+  /* Message */
+  --message-size: clamp(0.875rem, 0.831rem + 0.1878vw, 1rem);
+  --message-line-height: clamp(1.125rem, 1.059rem + 0.2817vw, 1.3125rem);
+  --message-weight: 500;
+
+  /* Mark All */
+  --text-action-size: clamp(0.875rem, 0.831rem + 0.1878vw, 1rem);
+  --text-action-line-height: clamp(1.125rem, 1.059rem + 0.1878vw, 1.25rem);
+  --text-action-weight: 500;
+}
+
+body {
+  background-color: var(--color-bg-page);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+main {
+  background-color: var(--color-bg-surface);
+  /* 730px wide, approximately 839px tall */
+  max-width: 730px;
+  max-height: 839px;
+}

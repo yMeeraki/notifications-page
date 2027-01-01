@@ -1,7 +1,13 @@
+import { useState } from "react";
+import { notifications } from "./../data/notifications.js";
+import Header from "./Header";
+
 export default function Card() {
+  const [notificationList, setnotificationList] = useState(notifications);
   return (
     <main>
-      Notifications 3 Mark all as read Mark Webber reacted to your recent post
+      <Header/>
+      Mark Webber reacted to your recent post
       My first tournament today! 1m ago Angela Gray followed you 5m ago Jacob
       Thompson has joined your group Chess Club 1 day ago Rizky Hasanuddin sent
       you a private message 5 days ago Hello, thanks for setting up the Chess
