@@ -7,7 +7,7 @@ export default function Notification({ notification }) {
       <div className="notification-content">
         <p>
           <strong>{notification.user}</strong> {notification.action}{" "}
-          <a>{notification.target && notification.target}</a>
+          {notification.target && <span>{notification.target}</span>}
         </p>
         <span>{notification.time}</span>
       </div>

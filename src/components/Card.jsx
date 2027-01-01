@@ -5,9 +5,13 @@ import Notification from "./Notification.jsx";
 
 export default function Card() {
   const [notificationList, setnotificationList] = useState(notifications);
+
+  const unreadCount = notificationList.filter(
+    (notification) => notification.unread,
+  ).length;
   return (
     <main>
-      <Header />
+      <Header unread={unreadCount} />
       <section>
         <ul className="notification-list">
           {notificationList.map((notification) => (
